@@ -1,0 +1,7 @@
+[12:27:19][D][jomini_effect_impl.cpp:444]: file: common/on_action/rr_test.txt line: 5 (rr_test_boot): RR_TEST BEGIN native production-effects fixture
+[12:27:19][D][jomini_effect_impl.cpp:444]: file: common/on_action/rr_test.txt line: 10 (rr_test_boot): RR_TEST PASS road costs 40 gold
+[12:27:19][D][jomini_effect_impl.cpp:444]: file: common/on_action/rr_test.txt line: 12 (rr_test_boot): RR_TEST PASS road county modifier
+[12:27:19][D][jomini_effect_impl.cpp:444]: file: common/on_action/rr_test.txt line: 16 (rr_test_boot): RR_TEST PASS granary costs 25 gold
+[12:27:19][D][jomini_effect_impl.cpp:444]: file: common/on_action/rr_test.txt line: 18 (rr_test_boot): RR_TEST PASS granary county modifier
+[12:27:19][D][jomini_effect_impl.cpp:444]: file: common/on_action/rr_test.txt line: 21 (rr_test_boot): RR_TEST PASS accounts character modifier
+[12:27:19][D][jomini_effect_impl.cpp:444]: file: common/on_action/rr_test.txt line: 24 (rr_test_boot): RR_TEST END
