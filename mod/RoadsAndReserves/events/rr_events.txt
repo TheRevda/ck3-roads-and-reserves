@@ -1,0 +1,42 @@
+﻿namespace = rr_reserves
+
+rr_reserves.0001 = {
+    type = character_event
+    title = rr_reserves.0001.t
+    desc = rr_reserves.0001.desc
+    theme = stewardship
+    left_portrait = { character = root animation = personality_rational }
+    option = {
+        name = rr_reserves.0001.a
+        trigger = { gold >= 40 exists = capital_county }
+        rr_repair_roads_effect = yes
+    }
+    option = {
+        name = rr_reserves.0001.b
+        trigger = { gold >= 25 exists = capital_county }
+        rr_stock_granaries_effect = yes
+    }
+    option = {
+        name = rr_reserves.0001.c
+        rr_review_accounts_effect = yes
+    }
+    option = { name = rr_reserves.0001.d }
+}
+
+# A short follow-up gives the choice an ending; it does not grant another payout.
+rr_reserves.0002 = {
+    type = character_event
+    title = rr_reserves.0002.t
+    desc = rr_reserves.0002.desc
+    theme = stewardship
+    left_portrait = { character = root animation = personality_rational }
+    option = { name = rr_reserves.0002.a }
+}
+rr_reserves.0003 = {
+    type = character_event
+    title = rr_reserves.0003.t
+    desc = rr_reserves.0003.desc
+    theme = stewardship
+    left_portrait = { character = root animation = personality_rational }
+    option = { name = rr_reserves.0003.a }
+}

@@ -1,0 +1,15 @@
+﻿# Shared by the real options and the opt-in isolated test fixture.
+rr_repair_roads_effect = {
+    remove_short_term_gold = 40
+    capital_county = { add_county_modifier = { modifier = rr_repaired_roads years = 3 } }
+    trigger_event = { id = rr_reserves.0002 days = 30 }
+}
+rr_stock_granaries_effect = {
+    remove_short_term_gold = 25
+    capital_county = { add_county_modifier = { modifier = rr_stocked_granaries years = 3 } }
+    trigger_event = { id = rr_reserves.0003 days = 30 }
+}
+rr_review_accounts_effect = {
+    add_character_modifier = { modifier = rr_recorded_accounts years = 2 }
+    add_stress = 10
+}

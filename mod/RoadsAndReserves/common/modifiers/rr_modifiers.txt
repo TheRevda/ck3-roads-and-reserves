@@ -1,0 +1,3 @@
+﻿rr_repaired_roads = { all_tax_mult = 0.05 popular_opinion_add = 5 }
+rr_stocked_granaries = { popular_opinion_add = 10 }
+rr_recorded_accounts = { monthly_stewardship_lifestyle_xp_gain_mult = 0.05 }
